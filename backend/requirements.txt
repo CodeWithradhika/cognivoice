@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+numpy
+scikit-learn==1.6.1
+joblib
+librosa
+soundfile
+torch
+transformers
+sentence-transformers
+openai-whisper
