@@ -137,7 +137,7 @@ audio{width:100%;margin-bottom:14px}.err{color:#ff8a8a;margin-top:12px;font-size
 <div class="card"><h3>Weak signal</h3><p>ROC-AUC ≈ 0.71 on 215 speakers from public-figure interviews. Topic and recording quality may confound results.</p></div>
 <div class="card"><h3>Privacy by design</h3><p>Audio is deleted after analysis. A real study would need consent and explicit retention controls.</p></div></div></div></section>
 
-<section><div class="w"><div class="lab">09 / Project team</div><h2>Three disciplines. A shared research question.</h2><p class="lead">Edit names and roles in the <code style="display:inline;padding:2px 8px;margin:0">TEAM</code> array at the bottom of this file.</p><div class="g3" id="tm"></div></div></section>
+<section><div class="w"><div class="lab">09 / Project team</div><h2>Three disciplines. A shared research question.</h2><p class="lead">Who worked on what.</p><div class="g3" id="tm"></div></div></section>
 
 <footer class="w" style="padding-bottom:60px"><div class="ft"><div class="logo"><i>〰</i>Cogni<b>Voice</b></div><p style="color:var(--mut)">Speech-based early cognitive-health screening · B.Tech AI-in-Healthcare research project.</p><hr>
 <p style="margin:0"><b>Medical disclaimer:</b> <span style="color:var(--mut)">CogniVoice is a student research prototype. It is not a medical device, does not provide a diagnosis, and must not be used to make healthcare decisions.</span></p><hr><div class="mono" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px"><span>© 2026 COGNIVOICE · ACADEMIC PROJECT</span><span>NO CLINICAL CLAIMS</span></div></div></footer>
@@ -146,7 +146,7 @@ audio{width:100%;margin-bottom:14px}.err{color:#ff8a8a;margin-top:12px;font-size
 // ===== CONFIG: Hugging Face Space URL daalo deploy ke baad =====
 const BACKEND_URL="https://trademark-exams-creativity-starter.trycloudflare.com";
 const API=(location.protocol==="file:"||location.hostname==="localhost")?"http://localhost:8000":BACKEND_URL;
-const TEAM=[["01","Radhika","Model training & app","Speech/NLP pipeline, evaluation and the interactive demo."],["02","Team Member Two","Your role here","Describe the contribution."],["03","Team Member Three","Your role here","Describe the contribution."]];
+const TEAM=[["01","Radhika","Model training & app","Speech/NLP pipeline, evaluation and the interactive demo."],["02","Kanan Sharma","Data & evaluation","Dataset preparation, speaker-grouped splits and evaluation of the models."],["03","Rishika","Research & documentation","Literature review, project report and presentation."]];
 const STEPS=[["Describe","20–90 SECONDS OF NATURAL SPEECH","Free speech sample","A person speaks freely, for example describing a picture, a memory or their day. Free speech keeps pauses, word choice and narrative structure.","INPUT → audio (wav / mp3 / m4a / webm)"],
 ["Transcribe","WHISPER BASE.EN","Speech to text","Audio is resampled to 16 kHz mono and transcribed with a prompt that preserves fillers such as “um” and “uh”.","audio → transcript"],
 ["Listen","ACOUSTIC STREAM","How the voice sounds","WavLM embeddings (layers 3, 6, 9, 12) describe the voice. MFCC, pitch and pause measurements are shown as report stats.","audio → 3,072-d embedding"],
